@@ -1,5 +1,14 @@
 # Wiki-Flow
 
+![Next.js 15](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
+![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
+![Tailwind CSS 4](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss)
+![Prisma 6](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker)
+[![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+
 把分散的 Markdown 笔记整理成一个可浏览、可讨论的知识库。可以先导入单篇 `.md` 或一批 `.zip` 文章，再用树形分类整理目录、用标签串联主题，最后决定哪些文章公开、哪些需要访问码、哪些仅供私下查看。
 
 [本地启动](#本地启动) · [Docker 部署](#docker-部署) · [数据模型](prisma/schema.prisma) · [English](#english)
